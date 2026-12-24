@@ -65,6 +65,9 @@ describe("Core Business Logic - createLocalStore", () => {
     });
 
     it("should persist data to localStorage on initialization", () => {
+      // createLocalStore 为懒加载：首次访问（getAll）时才把默认数据写入 localStorage
+      // 且 vitest 在用例间会自动清空 mock 调用记录，需在用例内触发后再断言
+      testStore.getAll();
       expect(localStorageMock.setItem).toHaveBeenCalled();
     });
 

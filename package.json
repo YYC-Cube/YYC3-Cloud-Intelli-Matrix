@@ -174,7 +174,7 @@
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^8.4.4",
-    "vite-plugin-electron": "^0.28.0",
+    "vite-plugin-electron": "^1.2.0",
     "vite-plugin-electron-renderer": "^0.14.0",
     "vitest": "^5.1.2",
     "vitest-axe": "^0.1.0",
